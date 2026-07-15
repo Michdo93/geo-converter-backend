@@ -4,3 +4,4 @@ gunicorn==21.2.0
 gpxpy==1.6.2
 fastkml==1.0a2
 shapely==2.0.3
+setuptools==69.0.3
